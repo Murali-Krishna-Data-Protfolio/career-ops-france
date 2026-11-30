@@ -1,10 +1,10 @@
 # Job matches — Murali Krishna
 
-France · English-only · data roles · updated 2026-11-29 15:56 UTC
+France · English-only · data roles · updated 2026-11-30 19:51 UTC
 
 Priority sources (scanned first): Allianz France. Alert threshold: 55/100 (40 for priority sources).
 
-## ✅ Open matches (31)
+## ✅ Open matches (32)
 
 | Score | Company | Role | Location | Date | CV skills found |
 |---:|---|---|---|---|---|
@@ -19,6 +19,7 @@ Priority sources (scanned first): Allianz France. Alert threshold: 55/100 (40 fo
 | **80** | PIGMENT | [Data Engineer (Growth Team)](https://www.welcometothejungle.com/en/companies/pigment/jobs/growth-engineer_paris_PIGME_7qJl5ad) | Paris, France | 2026-11-09 | SQL, dbt, Python, Snowflake, Lineage/governance, Lakehouse/warehouse |
 | **80** | Dataiku | [Sr Data Platform Engineer](https://job-boards.greenhouse.io/dataiku/jobs/6270038004) | France, Remote; Spain, Remote; United Kingdom, Remote | 2026-11-24 | SQL, Azure, Python, Snowflake, Data modeling, CI/CD |
 | **78** | Back Market | [Experienced Analytics Engineer - Customer Experience](https://jobs.ashbyhq.com/backmarket/decc0c58-1c72-4eed-9f4c-81b388bd805e) | Bordeaux · France · Paris | 2026-11-17 | SQL, dbt, Python, Data modeling, Airflow, Data quality |
+| **78** | Back Market | [Senior Analytics Engineer — Care & Shipping](https://jobs.ashbyhq.com/backmarket/6cba42fb-3312-468d-89ae-23077b57644c) | Bordeaux · France | 2026-11-30 | SQL, dbt, Python, Data modeling, Semantic models, CI/CD |
 | **75** | Joko | [Data Engineer](https://www.welcometothejungle.com/en/companies/joko/jobs/data-engineer_paris_JOKO_K6yZbxR) | Paris, France | 2026-11-10 | SQL, dbt, Python, Snowflake, Data modeling, Airflow |
 | **73** | Mirakl | [Data Engineer](https://www.welcometothejungle.com/en/companies/mirakl/jobs/data-engineer_paris) | Paris, France | 2026-11-14 | SQL, Databricks, Python, Spark, Airflow, CI/CD |
 | **70** | 360Learning | [Analytics Engineer](https://www.welcometothejungle.com/en/companies/360learning/jobs/analytics-engineer_paris) | Paris | 2026-10-22 | SQL, dbt, Snowflake, Data modeling, KPI dashboards |

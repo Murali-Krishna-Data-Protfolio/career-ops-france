@@ -57,4 +57,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/blockchain-com/jobs/data-scientist_paris_ag3xxpjr | Blockchain.com | Data Analyst | Paris, France | posted: 2026-11-19 | yrs: none stated
 - [ ] https://www.welcometothejungle.com/en/companies/joko/jobs/data-analyst | Joko | Data Analyst | Paris, France, Remote | 48000-84000 EUR | posted: 2026-11-26 | yrs: none stated
 
+- [ ] https://jobs.ashbyhq.com/backmarket/6cba42fb-3312-468d-89ae-23077b57644c | Back Market | Senior Analytics Engineer — Care & Shipping | Bordeaux · France | posted: 2026-11-30 | yrs: 5+ above band
+
 ## Processed
