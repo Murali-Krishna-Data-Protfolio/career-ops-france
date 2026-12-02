@@ -59,4 +59,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/backmarket/6cba42fb-3312-468d-89ae-23077b57644c | Back Market | Senior Analytics Engineer — Care & Shipping | Bordeaux · France | posted: 2026-11-30 | yrs: 5+ above band
 
+- [ ] https://jobs.ashbyhq.com/backmarket/136133fe-bb2d-498d-ae0f-45d603697dab | Back Market | Senior Data Analyst - Seller Engagement | Paris · France · Bordeaux | posted: 2026-12-01 | yrs: 5+ above band
+- [ ] https://www.welcometothejungle.com/en/companies/voyage-prive/jobs/senior-analytics-engineer-m-f-d_aix-en-provence | Voyage Privé | Senior Analytics Engineer - m/f/d | Aix-en-Provence, France | posted: 2026-12-02 | yrs: none stated
+
 ## Processed
