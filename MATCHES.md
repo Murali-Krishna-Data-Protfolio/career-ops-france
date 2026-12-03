@@ -1,10 +1,10 @@
 # Job matches — Murali Krishna
 
-France · English-only · data roles · updated 2026-12-02 03:49 UTC
+France · English-only · data roles · updated 2026-12-03 08:32 UTC
 
 Priority sources (scanned first): Allianz France. Alert threshold: 55/100 (40 for priority sources).
 
-## ✅ Open matches (33)
+## ✅ Open matches (35)
 
 | Score | Company | Role | Location | Date | CV skills found |
 |---:|---|---|---|---|---|
@@ -18,6 +18,7 @@ Priority sources (scanned first): Allianz France. Alert threshold: 55/100 (40 fo
 | **83** | Luxurynsight | [Data Engineer Luxurynsight](https://www.welcometothejungle.com/en/companies/luxurynsight/jobs/data-engineer-luxurynsight_paris) | Paris, France | 2026-10-12 | SQL, dbt, Python, Snowflake, Data modeling, Airflow |
 | **80** | PIGMENT | [Data Engineer (Growth Team)](https://www.welcometothejungle.com/en/companies/pigment/jobs/growth-engineer_paris_PIGME_7qJl5ad) | Paris, France | 2026-11-09 | SQL, dbt, Python, Snowflake, Lineage/governance, Lakehouse/warehouse |
 | **80** | Dataiku | [Sr Data Platform Engineer](https://job-boards.greenhouse.io/dataiku/jobs/6270038004) | France, Remote; Spain, Remote; United Kingdom, Remote | 2026-11-24 | SQL, Azure, Python, Snowflake, Data modeling, CI/CD |
+| **80** | Dataiku | [Analytics Engineer](https://job-boards.greenhouse.io/dataiku/jobs/6271324004) | France, Paris; United Kingdom, London | 2026-12-03 | Power BI, SQL, Python, Snowflake, Data quality, Lineage/governance |
 | **78** | Back Market | [Experienced Analytics Engineer - Customer Experience](https://jobs.ashbyhq.com/backmarket/decc0c58-1c72-4eed-9f4c-81b388bd805e) | Bordeaux · France · Paris | 2026-11-17 | SQL, dbt, Python, Data modeling, Airflow, Data quality |
 | **78** | Back Market | [Senior Analytics Engineer — Care & Shipping](https://jobs.ashbyhq.com/backmarket/6cba42fb-3312-468d-89ae-23077b57644c) | Bordeaux · France | 2026-11-30 | SQL, dbt, Python, Data modeling, Semantic models, CI/CD |
 | **75** | Joko | [Data Engineer](https://www.welcometothejungle.com/en/companies/joko/jobs/data-engineer_paris_JOKO_K6yZbxR) | Paris, France | 2026-11-10 | SQL, dbt, Python, Snowflake, Data modeling, Airflow |
@@ -39,6 +40,7 @@ Priority sources (scanned first): Allianz France. Alert threshold: 55/100 (40 fo
 | **58** | Qonto | [People Data Analyst](https://jobs.ashbyhq.com/qonto/b92ce185-667d-4568-8010-af0db7fc2ad0) | Paris, France · Paris | 2026-10-19 | SQL, KPI dashboards, FP&A / finance, Excel |
 | **58** | Betclic Group | [Senior Data Analyst - Sport F/M (Hybrid)](https://www.welcometothejungle.com/en/companies/betclic/jobs/senior-data-analyst-sport-f-m-hybrid_bordeaux) | Bordeaux, France | 2026-10-10 | SQL, Python, Snowflake, Airflow |
 | **58** | Betclic Group | [Senior Data Analyst F/M (Hybrid)](https://www.welcometothejungle.com/en/companies/betclic/jobs/senior-data-analyst-f-m-hybrid_bordeaux_BG_N4JGkg1) | Bordeaux, France | 2026-11-09 | SQL, Python, Snowflake, Airflow |
+| **58** | Betclic Group | [Senior Data Analyst - Customer Experience](https://www.welcometothejungle.com/en/companies/betclic/jobs/senior-data-analyst-care_bordeaux) | Bordeaux, France | 2026-12-03 | SQL, Python, Snowflake, Airflow |
 | **55** | Swan | [Senior Freelance Analytics Engineer](https://www.welcometothejungle.com/en/companies/swan/jobs/senior-freelance-analytics-engineer_paris) | Paris, France | 2026-10-28 | SQL, dbt, Snowflake |
 | **55** | Back Market | [Senior Data Analyst - Seller Engagement](https://jobs.ashbyhq.com/backmarket/136133fe-bb2d-498d-ae0f-45d603697dab) | Paris · France · Bordeaux | 2026-12-01 | SQL, Python, KPI dashboards |
 
@@ -48,12 +50,13 @@ Priority sources (scanned first): Allianz France. Alert threshold: 55/100 (40 fo
 |---:|---|---|---|---|---|
 | **68** | Alma | [Business Analyst](https://www.welcometothejungle.com/en/companies/alma/jobs/business-analyst_paris_ALMA_dKeWokk) | Paris, France | 2026-10-15 | SQL, dbt, Python, Data modeling, Data quality, KPI dashboards |
 
-<details><summary>Below threshold (5) · rejected as French / French required: 1</summary>
+<details><summary>Below threshold (6) · rejected as French / French required: 1</summary>
 
 | Score | Company | Role | Location | Date | CV skills found |
 |---:|---|---|---|---|---|
 | ⭐ **30** | Allianz France | [Senior Consultant (m/f/d) - Allianz Consulting - AI & Productivity / Business Analyst](https://careers.allianz.com/global/en/job/108298/Senior-Consultant-m-f-d-Allianz-Consulting-AI-Productivity-Business-Analyst) | PUTEAUX, Hauts-de-Seine, France, 92800 | 2026-10-23 | FP&A / finance, Excel |
 | **48** | Voyage Privé | [Senior Analytics Engineer - m/f/d](https://www.welcometothejungle.com/en/companies/voyage-prive/jobs/senior-analytics-engineer-m-f-d_aix-en-provence) | Aix-en-Provence, France | 2026-12-02 | SQL, dbt, Lineage/governance |
+| **30** | Ledger | [Data Scientist & Analytics Engineer](https://www.welcometothejungle.com/en/companies/ledger/jobs/analytics-engineer_paris) | Paris, France | 2026-12-03 | SQL, dbt, Snowflake, Data quality, KPI dashboards |
 | **15** | Accor Tech & Digital | [Senior Consumer, Market Insights & Business Analyst - M/F/X](https://www.welcometothejungle.com/en/companies/accor-tech-and-digital/jobs/senior-consumer-market-insights-business-analyst-m-f-x_issy-les-moulineaux) | Issy-les-Moulineaux, France | 2026-10-12 | FP&A / finance, Excel |
 | **15** | Rivercell | [Bioinformatics Data Engineer](https://www.welcometothejungle.com/en/companies/rivercell/jobs/ad1190c4-665b-4b02-8f6f-9b9e9b8c29bf) | Paris, France | 2026-10-06 | Python, Data quality, Lineage/governance |
 | **10** | Veepee | [Site Reliability Engineer- Data Platform (W/M/X)](https://jobs.lever.co/veepee/58ef2030-56d9-456a-96d0-63ab69506ab8) | Paris | 2026-11-04 | Python, CI/CD |

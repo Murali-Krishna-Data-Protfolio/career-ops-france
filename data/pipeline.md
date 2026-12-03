@@ -62,4 +62,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/backmarket/136133fe-bb2d-498d-ae0f-45d603697dab | Back Market | Senior Data Analyst - Seller Engagement | Paris · France · Bordeaux | posted: 2026-12-01 | yrs: 5+ above band
 - [ ] https://www.welcometothejungle.com/en/companies/voyage-prive/jobs/senior-analytics-engineer-m-f-d_aix-en-provence | Voyage Privé | Senior Analytics Engineer - m/f/d | Aix-en-Provence, France | posted: 2026-12-02 | yrs: none stated
 
+- [ ] https://job-boards.greenhouse.io/dataiku/jobs/6271324004 | Dataiku | Analytics Engineer | France, Paris; United Kingdom, London | posted: 2026-12-02 | yrs: 3+
+- [ ] https://www.welcometothejungle.com/en/companies/ledger/jobs/analytics-engineer_paris | Ledger | Data Scientist & Analytics Engineer | Paris, France | posted: 2026-12-03 | yrs: 2-4
+- [ ] https://www.welcometothejungle.com/en/companies/betclic/jobs/senior-data-analyst-care_bordeaux | Betclic Group | Senior Data Analyst - Customer Experience | Bordeaux, France | posted: 2026-12-03 | yrs: none stated
+
 ## Processed
