@@ -66,4 +66,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.welcometothejungle.com/en/companies/ledger/jobs/analytics-engineer_paris | Ledger | Data Scientist & Analytics Engineer | Paris, France | posted: 2026-12-03 | yrs: 2-4
 - [ ] https://www.welcometothejungle.com/en/companies/betclic/jobs/senior-data-analyst-care_bordeaux | Betclic Group | Senior Data Analyst - Customer Experience | Bordeaux, France | posted: 2026-12-03 | yrs: none stated
 
+- [ ] https://job-boards.greenhouse.io/shifttechnology/jobs/8225360003 | Shift Technology | Senior Data Engineer - Databricks & Spark | France - Paris | posted: 2026-12-04 | yrs: none stated
+- [ ] https://job-boards.greenhouse.io/shifttechnology/jobs/8219938003 | Shift Technology | Senior Data Platform Engineer | France - Paris | posted: 2026-12-04 | yrs: 5+ above band
+- [ ] https://www.welcometothejungle.com/en/companies/coface/jobs/data-engineer-knowledge-graph-ai_bois-colombes | Coface | Data Engineer – Knowledge Graph & AI | Bois-Colombes, France | posted: 2026-12-03 | yrs: 4-7
+
 ## Processed
